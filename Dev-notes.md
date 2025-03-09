@@ -59,3 +59,11 @@ docs = [
     "myst-parser>=2.0.0",
 ]
 ```
+
+## Using only `pyproject.toml`
+
+If the `pyproject.toml` contains the list of dependencies without any specification for a tool (such as poetry)
+it will be possible to install the dependencies with `pip`. This means, that there is no need to keep the
+`requirements.txt` 
+
+There is a [a good blogpost about it](https://medium.com/@devsjc/the-complete-guide-to-pyproject-toml-replace-setup-py-and-requirements-txt-553f899dc267)
