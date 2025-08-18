@@ -67,3 +67,8 @@ it will be possible to install the dependencies with `pip`. This means, that the
 `requirements.txt` 
 
 There is a [a good blogpost about it](https://medium.com/@devsjc/the-complete-guide-to-pyproject-toml-replace-setup-py-and-requirements-txt-553f899dc267)
+
+
+## For the changelog
+
+https://keepachangelog.com/en/1.1.0/
